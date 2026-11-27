@@ -1,0 +1,3 @@
+@echo off
+cd /d "%~dp0"
+powershell -NoProfile -ExecutionPolicy Bypass -Command "Invoke-WebRequest -Uri 'https://raw.githubusercontent.com/GGAIMFIRE/Otimizacao-Windows/main/Otimizacao.bat' -OutFile 'Otimizacao.bat'; Start-Process 'Otimizacao.bat' -Verb RunAs"
